@@ -8,7 +8,7 @@ Detects, diagnoses, and auto-fixes failures in API integrations, CRM syncs, webh
 
 ```bash
 cd ~/.claude/skills
-git clone https://github.com/alchemail/integration-monitor-skill integration-monitor
+git clone https://github.com/arrrgr/integration-monitor-skill integration-monitor
 ```
 
 Then in Claude Code, invoke with `/integration-monitor` or mention monitoring/self-healing integrations in chat.
